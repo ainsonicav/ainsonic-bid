@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="마이크로폰 카테고리 대표 이미지">
+<rect width="400" height="300" fill="#EEF1F5"/>
+<circle cx="330" cy="52" r="70" fill="#E2E8F0"/>
+<rect x="168" y="38" width="64" height="118" rx="32" fill="#1B2430"/>
+<path d="M178 72 h44 M178 96 h44 M178 120 h44" stroke="#F59E0B" stroke-width="7" stroke-linecap="round"/>
+<path d="M132 112 a68 68 0 0 0 136 0" fill="none" stroke="#45505E" stroke-width="10" stroke-linecap="round"/>
+<path d="M200 182 v58 M150 262 h100" stroke="#1B2430" stroke-width="12" stroke-linecap="round"/>
+</svg>

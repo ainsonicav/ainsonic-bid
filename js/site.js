@@ -98,8 +98,55 @@
     return '<span class="badge badge-gray">해은</span>';
   }
 
+
+  /* ---------- 썸네일: 실제 제품 이미지(확인된 것만) → 카테고리 대표 이미지 폴백 ---------- */
+  var CATEGORY_THUMB = {
+    '스피커': 'speaker', '브래킷': 'bracket',
+    '전관방송 주장비': 'pa-main', '전관방송 앰프': 'pa-amp', '전관방송 옵션모듈': 'module',
+    'LED 안내전광판': 'led', '오디오앰프': 'amp', '오디오믹서': 'mixer',
+    '이퀄라이저': 'eq', '마이크로폰': 'mic'
+  };
+  /* 모델명이 정확히 일치하는 제조사 공식 이미지만 여기에 넣는다. 없으면 카테고리 이미지. */
+  var ITEM_THUMB = {
+    'VR2-10810': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/install-sound/vortis-2/conversions/hk-audio-vr2-10810-front-detail.jpg',
+    'VR2-10810 100V': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/install-sound/vortis-2/conversions/hk-audio-vr2-10810-front-detail.jpg',
+    'VR2-11210': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/install-sound/vortis-2/conversions/hk-audio-vr2-11210-front-detail.jpg',
+    'VR2-11510': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/install-sound/vortis-2/conversions/hk-audio-vr2-11510-front-detail.jpg',
+    'VR2-11214': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/install-sound/vortis-2/conversions/hk-audio-vr2-11214-front-detail.jpg',
+    'VR2-11514': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/install-sound/vortis-2/conversions/hk-audio-vr2-11514-front-detail.jpg',
+    'VR2-21214': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/install-sound/vortis-2/conversions/hk-audio-vr2-21214-front-detail.jpg',
+    'CX 8 L': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/cx8/conversions/hk-audio-cx8-front-detail.jpg',
+    'CX 8 R': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/cx8/conversions/hk-audio-cx8-front-detail.jpg',
+    'CX 12 L': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/cx12/conversions/hk-audio-cx12-front-detail.jpg',
+    'CX 12 R': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/cx12/conversions/hk-audio-cx12-front-detail.jpg',
+    'CX 15 L': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/cx15/conversions/hk-audio-cx15-front-detail.jpg',
+    'CX 15 R': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/cx15/conversions/hk-audio-cx15-front-detail.jpg',
+    'CX 210 LT': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/cx210lt/conversions/hk-audio-contour-x-210-lt-front-detail.jpg',
+    'C 6': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/cosmo/c6/conversions/hk-audio-cosmo-c6-front-detail.jpg',
+    'C 8': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/cosmo/c8/conversions/hk-audio-cosmo-c8-front-detail.jpg',
+    'C 10': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/cosmo/c10/conversions/hk-audio-cosmo-c10-front-detail.jpg',
+    'CS 118': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/c-sub-118/conversions/hk-audio-c-sub-118-front-detail.jpg',
+    'CS 218': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/c-sub-218/conversions/hk-audio-c-sub-218-front-detail.jpg',
+    'CF 118': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/cosmo/cf118/conversions/hk-audio-cosmo-cf118-front-detail.jpg'
+  };
+  function categoryThumb(it) {
+    return base + 'assets/thumbs/' + (CATEGORY_THUMB[it.category] || 'speaker') + '.svg';
+  }
+  function thumbHtml(it, cls) {
+    var real = ITEM_THUMB[it.model];
+    var src = real || categoryThumb(it);
+    var badgeText = !real ? '카테고리 대표 이미지'
+      : (/^CX (8|12|15) [LR]$/.test(it.model) ? '제품 이미지 · L/R 공통'
+      : (it.model === 'VR2-10810 100V' ? '제품 이미지 · 동일 모델' : '제품 이미지'));
+    var label = '<span class="thumb-badge">' + badgeText + '</span>';
+    var alt = esc(it.model) + ' ' + esc(it.category) + (real ? ' 제품 이미지' : ' 카테고리 대표 이미지');
+    return '<span class="thumb-box ' + (cls || '') + '">' +
+      '<img src="' + esc(src) + '" alt="' + alt + '" loading="lazy" decoding="async" ' +
+      'onerror="this.onerror=null;this.src=\'' + esc(categoryThumb(it)) + '\'">' + label + '</span>';
+  }
+
   function resultHtml(it) {
-    return '<div class="result">' +
+    return '<div class="result">' + thumbHtml(it, 'thumb-result') +
       '<div class="r-main"><b>' + esc(it.model) + ' ' + brandBadge(it) + '</b>' +
       '<small>' + esc(it.category) + ' · ' + esc(it.manufacturer) + '</small></div>' +
       '<div class="r-reg">' + esc(it.regName) +
@@ -117,6 +164,7 @@
     var compat = it.compat ? '<br><span class="muted">대응: ' + esc(it.compat) + '</span>' : '';
     var inc = it.incoterm === '납품장소 하차도' ? '<span class="badge badge-amber">하차도</span> ' : '';
     return '<tr id="item-' + esc(it.id) + '">' +
+      '<td data-label="이미지" class="thumb-cell">' + thumbHtml(it) + '</td>' +
       '<td data-label="분류" class="cat">' + esc(it.category) + '</td>' +
       '<td data-label="모델명" class="model">' + esc(it.model) + '</td>' +
       '<td data-label="조달 등록 품명" class="reg">' + esc(it.regName) + '</td>' +
@@ -129,7 +177,7 @@
   }
 
   function rowsHtml(items) {
-    if (!items.length) return '<tr><td colspan="8" class="muted">해당하는 품목이 없습니다.</td></tr>';
+    if (!items.length) return '<tr><td colspan="9" class="muted">해당하는 품목이 없습니다.</td></tr>';
     return items.map(rowHtml).join('');
   }
 
@@ -169,7 +217,7 @@
       });
     }).catch(function () {
       nodes.forEach(function (el) {
-        el.innerHTML = '<tr><td colspan="8" class="muted">품목 데이터를 불러오지 못했습니다. 새로고침하거나 이메일(ainsonicav@gmail.com)로 문의해 주세요.</td></tr>';
+        el.innerHTML = '<tr><td colspan="9" class="muted">품목 데이터를 불러오지 못했습니다. 새로고침하거나 이메일(ainsonicav@gmail.com)로 문의해 주세요.</td></tr>';
       });
     });
   }

@@ -476,3 +476,34 @@ details.fold .fold-body{padding:0 16px 16px}
 @media (prefers-reduced-motion:reduce){
   *{scroll-behavior:auto !important;transition:none !important;animation:none !important}
 }
+
+/* ---------- Product thumbnails ---------- */
+.thumb-box{position:relative;display:flex;align-items:center;justify-content:center;width:96px;height:72px;min-height:72px;max-height:72px;border:1px solid var(--line-soft);border-radius:10px;background:#EEF1F5;overflow:hidden}
+.thumb-box img{width:100%;height:100%;min-height:0;max-height:72px;object-fit:contain}
+.thumb-badge{position:absolute;left:4px;bottom:4px;padding:2px 5px;border-radius:5px;background:rgba(27,36,48,.82);color:#fff;font-size:9.5px;font-weight:600;line-height:1.2;white-space:nowrap}
+table.tbl td.thumb-cell{width:108px}
+.result{grid-template-columns:96px minmax(0,1.5fr) minmax(0,1.2fr) auto}
+.mcard .thumb-box{width:100%;height:150px;min-height:150px;max-height:150px;margin-bottom:14px}
+.mcard .thumb-box img{max-height:150px}
+@media (max-width:760px){
+  .result{grid-template-columns:76px minmax(0,1fr)}
+  .result .thumb-box{width:76px;height:62px;min-height:62px;max-height:62px}
+  .result .thumb-box img{max-height:62px}
+  .result .r-reg{grid-column:1/-1}
+  table.tbl.cards td.thumb-cell{width:auto;padding:0 0 10px}
+  table.tbl.cards td.thumb-cell::before{display:none}
+  table.tbl.cards .thumb-box{width:100%;height:150px;min-height:150px;max-height:150px}
+  table.tbl.cards .thumb-box img{max-height:150px}
+}
+
+@media (max-width:640px){
+  table.tbl.cards-fancy td.thumb-cell{grid-column:1/-1;grid-row:1;padding:0 0 10px}
+  table.tbl.cards-fancy td.model{grid-row:2}
+  table.tbl.cards-fancy td.price{grid-row:2}
+  table.tbl.cards-fancy td.cat{grid-row:3}
+  table.tbl.cards-fancy td.id{grid-row:3}
+  table.tbl.cards-fancy td.reg{grid-row:4}
+  table.tbl.cards-fancy td.contract{grid-row:5}
+  table.tbl.cards-fancy td.note{grid-row:6}
+  table.tbl.cards-fancy td.q{grid-row:7}
+}

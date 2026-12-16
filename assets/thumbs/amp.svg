@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="오디오앰프 카테고리 대표 이미지">
+<rect width="400" height="300" fill="#EEF1F5"/>
+<circle cx="330" cy="52" r="70" fill="#E2E8F0"/>
+<rect x="70" y="92" width="260" height="118" rx="12" fill="#1B2430"/>
+<rect x="92" y="114" width="120" height="16" rx="8" fill="#E8EDF3"/>
+<rect x="92" y="142" width="76" height="10" rx="5" fill="#45505E"/>
+<circle cx="120" cy="182" r="6" fill="#F59E0B"/><circle cx="154" cy="182" r="6" fill="#8FA0B3"/><circle cx="188" cy="182" r="6" fill="#8FA0B3"/><circle cx="222" cy="182" r="6" fill="#F59E0B"/><circle cx="256" cy="182" r="6" fill="#8FA0B3"/><rect x="268" y="112" width="38" height="38" rx="8" fill="none" stroke="#F59E0B" stroke-width="6"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="브래킷 카테고리 대표 이미지">
+<rect width="400" height="300" fill="#EEF1F5"/>
+<circle cx="330" cy="52" r="70" fill="#E2E8F0"/>
+<path d="M120 60 V215 Q120 245 150 245 H285" fill="none" stroke="#1B2430" stroke-width="26" stroke-linecap="round"/>
+<path d="M120 60 V215 Q120 245 150 245 H285" fill="none" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+<circle cx="120" cy="60" r="17" fill="#1B2430"/><circle cx="120" cy="60" r="7" fill="#fff"/>
+<circle cx="285" cy="245" r="17" fill="#1B2430"/><circle cx="285" cy="245" r="7" fill="#fff"/>
+<rect x="205" y="70" width="95" height="120" rx="12" fill="none" stroke="#45505E" stroke-width="8" stroke-dasharray="14 10"/>
+</svg>
