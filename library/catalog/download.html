@@ -1,0 +1,17 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한글 조달 카탈로그 PDF | 아인소닉 조달·공공</title>
+<style>body{font-family:"Noto Sans KR",sans-serif;color:#1B2430;background:#F4F5F7;text-align:center;padding:64px 20px}
+a.btn{display:inline-block;background:#F59E0B;color:#1B2430;font-weight:700;padding:14px 24px;border-radius:10px;text-decoration:none}</style></head>
+<body><h1>조달 등록 115품목 한글 카탈로그</h1>
+<p>PDF를 여는 중입니다. 자동으로 열리지 않으면 아래 버튼을 눌러 주세요.</p>
+<p><a class="btn" id="open" href="#">PDF 열기</a></p>
+<p><a href="./">웹 카탈로그로 돌아가기</a></p>
+<script src="catalog-pdf.js"></script>
+<script>
+(function(){var bin=atob(window.CATALOG_PDF_B64);var bytes=new Uint8Array(bin.length);
+for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+var url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+var a=document.getElementById('open');a.href=url;a.download='아인소닉-조달등록-115품목-한글카탈로그.pdf';
+window.location.replace(url);})();
+</script></body></html>
