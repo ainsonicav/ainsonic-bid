@@ -129,20 +129,114 @@
     'CS 218': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/contour-x/c-sub-218/conversions/hk-audio-c-sub-218-front-detail.jpg',
     'CF 118': 'https://hkaudio-production-dms.s3.eu-central-1.amazonaws.com/files/shares/concert-sound/cosmo/cf118/conversions/hk-audio-cosmo-cf118-front-detail.jpg'
   };
+  /* 나라장터 종합쇼핑몰 등록 이미지: 물품식별번호 일치 확인된 것만 */
+  var ITEM_THUMB_BY_ID = {
+    '25003193': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/28d79609-3982-4732-9265-7075c01c5049.jpg',
+    '25007460': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/7dd82bdf-3f05-4d10-ba2e-5c917a420c47.jpg',
+    '25016422': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/f724fa74-a048-4c89-b192-376468e72aa5.jpg',
+    '25032303': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/2c1e3093-d464-4cbf-8128-e93f85888260.jpg',
+    '25125125': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/4d24317c-d076-4231-b8cb-4fee90c92c70.jpg',
+    '25125126': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/2df3b18d-47d9-4ff6-a379-b57f806d0e6a.jpg',
+    '25125127': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/ddf465a9-5f5e-4bb2-9609-feaf9b983626.jpg',
+    '25125128': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/deea35fd-4d95-4e91-b97e-dd01bc59747c.jpg',
+    '25125129': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/8d45effc-afd5-4291-842b-baae98536b02.jpg',
+    '25125130': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/7ec0c6e7-46ff-4b83-ae53-7fb37e1a22ab.jpg',
+    '25125131': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/8810c5e5-223f-487b-b632-20849b114c40.jpg',
+    '25125132': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/140b12c9-2218-45f6-8e27-7e5fbf540d24.jpg',
+    '25125139': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/a797dc70-ced8-4bb6-a4f3-5e1af1151f8e.jpg',
+    '25125141': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/6d1448f6-99fc-42f2-937e-58c6398c37d7.jpg',
+    '25125144': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/38fc1c93-b9f0-4ff0-b601-ec5a9f75bd9e.jpg',
+    '25125147': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/893dbce0-dede-418c-98e7-83ce581dcf2d.jpg',
+    '25125148': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/dc8de630-066a-4483-9206-4675b43a53ef.jpg',
+    '25130300': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/21/fd02d2db-d05a-4e3d-a35b-c218c0c84899.jpg',
+    '25130302': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/21/1f567836-17e0-45ae-8b34-426c6bf35e15.jpg',
+    '25156727': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/22/170b3589-8071-46a2-aa43-6ede3a643118.jpg',
+    '25342316': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/20/e4808f05-11d5-4b51-81ab-28120b15a088.jpg',
+    '25345640': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/25/b08ad123-0202-4748-9e7e-b547e2f84fcf.jpg',
+    '25352427': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/03/28/17a134b4-2156-4d7b-9d4a-509eb4729a2a.jpg',
+    '25430801': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/06/11/528cc5a7-20d5-4cca-ad23-3074ee35f129.jpg',
+    '25607410': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2024/11/22/c6e1ff53-0169-41be-8222-4f730fb15a3a.jpg',
+    '25691284': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/02/18/fda6c9c8-9034-4b45-ae1a-f0d4d7bcff54.jpg',
+    '25691285': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/02/18/c871a2d2-f854-4902-bc17-cfcbc07b8792.jpg',
+    '25691286': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/02/18/c60d4e60-2d49-4349-9069-58985975013f.jpg',
+    '25722559': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/62665794-ae5f-48ae-98e2-8e69800fcbf8.jpg',
+    '25722560': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/bf0a102b-4eed-4d3a-bdfb-530a6449660a.jpg',
+    '25722566': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/fead94a0-aea6-40c0-ada5-3decd771fa06.jpg',
+    '25722567': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/d8931c4a-a7f2-41f7-b762-305c55f8304b.jpg',
+    '25722568': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/3bd746f6-d363-42d4-af17-b3d781a2562d.jpg',
+    '25722572': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/b840d10a-f239-4e62-b023-d09a0be78ff3.jpg',
+    '25722579': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/4533914b-613e-4193-8ccd-965d0102f1e6.jpg',
+    '25722584': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/3090840c-d763-4158-872c-4b3bb761cf9e.jpg',
+    '25722587': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/a188a966-bd12-4296-ac39-e5b15faeb641.jpg',
+    '25722588': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/a0850dcd-31ab-47b0-aed6-7b4aac8b2b9c.jpg',
+    '25722589': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/03/18/61a82e3d-6b14-4c86-b00e-227e722d35a3.jpg',
+    '25752287': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/04/07/88169e34-88e9-4ca9-a807-391bc956b26b.jpg',
+    '25752288': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/04/07/404608c1-e0eb-47fb-bedd-f2676540fdf5.jpg',
+    '25752289': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/04/07/9c7feecc-780d-466e-a90a-6af210849d87.jpg',
+    '25752290': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/04/07/c3cb608e-b7be-4cb2-8205-f5743405aa1f.jpg',
+    '25752291': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/04/07/bc8c8571-47aa-40c4-ac0a-6415c0e66d57.jpg',
+    '25772327': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/04/10/c24c1b38-1a7b-4425-9f16-57f0998e719f.jpg',
+    '25909920': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/29/82debed0-3164-4b27-8bcb-86b95f666593.png',
+    '25909921': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/29/ba04ab82-b9bc-44e3-b035-6af647bd7194.png',
+    '25909986': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/29/7afdd7aa-78da-4791-87fd-c26c281de7db.png',
+    '25909987': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/29/0996c412-2d13-428e-b388-1b170fe3190a.jpg',
+    '25909988': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/29/b47d89d4-ae16-4996-a166-494202bdc85b.jpg',
+    '25916391': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/3e8b3a9f-0c67-4f3e-87a1-a05faf904025.png',
+    '25916392': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/6e509464-c2f9-4b26-ae59-76eb7c40084f.png',
+    '25916393': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/1ca3769e-6ad2-42ab-935d-f04540c785a0.png',
+    '25916394': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/d874375f-3cb8-409b-96cc-761cf593f305.png',
+    '25916395': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/b5c01c11-1a27-4bcf-9ced-01819e1b7194.png',
+    '25916396': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/86bc965b-68fa-4327-8554-4a8b017f4ca1.png',
+    '25916397': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/da0760be-4df7-436d-ab04-48eea54231c2.png',
+    '25916398': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/1d153a08-2784-4bce-bb12-e81003c1271c.png',
+    '25916399': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/07/31/d4059482-8b36-477c-a3b5-f66ba71cb8ba.png',
+    '25921695': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/ff7171e8-6f42-4d10-a1b6-90f89c9f92bb.jpg',
+    '25921699': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/5b561e75-80e3-45f9-8e0d-1402546cb6a7.jpg',
+    '25921954': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/3cad0aa5-579e-40b1-972a-836147f0a81f.jpg',
+    '25923604': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/c4e1af65-4149-4926-8c61-11768979597b.jpg',
+    '25923605': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/1c7d46f1-bb97-4bd1-9319-d8b7afe53629.jpg',
+    '25923606': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/38c36102-dd1a-494d-bb7d-ad9177c5c71a.jpg',
+    '25923607': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/553cf45c-6b87-453b-90f4-41b07b723099.png',
+    '25923608': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/259fa28a-8ce0-41e4-8845-900cc734cec2.png',
+    '25923609': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/ab691b6c-d0e2-42d9-8009-5b7c148c71d4.png',
+    '25923610': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/337dd4f8-ef01-4a68-b6c8-ea2a3897d336.png',
+    '25923611': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/c73b2281-b8e6-4f60-b2ac-74d60471fa9d.png',
+    '25923612': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/56d031b4-ffdf-4236-838a-86f0453b6e17.png',
+    '25923613': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/2c426896-cfd3-4b16-930a-87ec17b9f1cd.png',
+    '25923614': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/71ef7f6e-e5c3-446b-b091-8e4e32deee2a.png',
+    '25923615': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/8c18dc83-cd67-4de2-93b3-8df746300975.jpg',
+    '25923616': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/7ce1f22c-49df-4da0-b802-8bdb809779a9.jpg',
+    '25923617': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/dd891b05-3432-4a3b-a717-d42ad172f80f.jpg',
+    '25923618': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/bfbe88b9-4840-4654-916d-2b4f13ae6b86.png',
+    '25923619': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/9e819462-4066-459b-8eb7-cc94247cd8be.jpg',
+    '25923620': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/e04106cf-2c0d-4d83-8a3f-0ed7b45b64f9.png',
+    '25923621': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/8c9b3f42-0f86-4211-9607-0dec5beb4ad7.png',
+    '25923622': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/08/04/edb04b0b-7421-4b55-bf33-18416e050a64.png',
+    '26034533': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/11/06/1469561a-0986-4b52-b188-2afded52a6a6.png',
+    '26034534': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/11/06/844f8c95-f951-4076-819b-08273d4c5f05.png',
+    '26048497': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/11/20/548c4401-d3b2-40e2-8090-647973c6f1ad.png',
+    '26048498': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/11/20/e45ed95d-a48f-435d-8055-801c858d85a2.png',
+    '26048499': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/11/20/a2565950-046d-4740-aa78-4b25e119c274.png',
+    '26048514': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/11/20/59fdae94-9803-499f-b14c-c252b38bbd66.png',
+    '26062213': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/12/02/ee05855a-d9df-47be-b7e2-9afac253c760.jpg',
+    '26062214': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/12/02/73b79674-3a79-4d0a-959f-66c0d4582eae.jpg',
+    '26062215': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/12/02/a556f515-a8a0-4b6d-a971-0f5d201e09ec.jpg',
+    '26062216': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/12/02/742c2c8e-9744-4a77-8cd8-f227687b6dfa.jpg',
+    '26062217': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/12/02/a809af52-b7db-40ec-b2b8-b70d79c5475a.jpg',
+    '26062218': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2025/12/02/e763d2ab-572e-4b51-bf85-5fd1ec7b5ec1.jpg',
+    '26125404': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2026/01/29/33f50e4f-6f23-462b-a978-ea074fbf13af.jpg',
+    '26125405': 'https://shop.g2b.go.kr/static/CataAttach/XezCatalog/XZMOK/item_image/2026/01/29/a7e706dd-1f50-455d-8f00-c33642936218.jpg'
+  };
   function categoryThumb(it) {
     return base + 'assets/thumbs/' + (CATEGORY_THUMB[it.category] || 'speaker') + '.svg';
   }
   function thumbHtml(it, cls) {
-    var real = ITEM_THUMB[it.model];
+    var real = ITEM_THUMB[it.model] || ITEM_THUMB_BY_ID[it.id];
     var src = real || categoryThumb(it);
-    var badgeText = !real ? '카테고리 대표 이미지'
-      : (/^CX (8|12|15) [LR]$/.test(it.model) ? '제품 이미지 · L/R 공통'
-      : (it.model === 'VR2-10810 100V' ? '제품 이미지 · 동일 모델' : '제품 이미지'));
-    var label = '<span class="thumb-badge">' + badgeText + '</span>';
     var alt = esc(it.model) + ' ' + esc(it.category) + (real ? ' 제품 이미지' : ' 카테고리 대표 이미지');
     return '<span class="thumb-box ' + (cls || '') + '">' +
       '<img src="' + esc(src) + '" alt="' + alt + '" loading="lazy" decoding="async" ' +
-      'onerror="this.onerror=null;this.src=\'' + esc(categoryThumb(it)) + '\'">' + label + '</span>';
+      'onerror="this.onerror=null;this.src=\'' + esc(categoryThumb(it)) + '\'">' + '</span>';
   }
 
   function resultHtml(it) {

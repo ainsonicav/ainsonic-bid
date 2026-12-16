@@ -249,7 +249,7 @@ html.all-prices-off .price-note-off{display:inline}
 .tip a{white-space:nowrap}
 
 /* ---------- Representative model cards ---------- */
-.models-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.models-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
 .mcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow-sm)}
 .mcard .cat{font:600 11px/1 var(--mono);color:var(--accent-strong);letter-spacing:.04em;margin-bottom:8px}
 .mcard .model{font:700 18px/1.2 var(--disp);letter-spacing:.01em;color:var(--navy);margin-bottom:4px}
@@ -277,11 +277,11 @@ table.tbl tbody tr:hover td{background:#FAFCFE}
 table.tbl .num{text-align:right}
 table.tbl .price{font:600 13px var(--mono);white-space:nowrap;color:var(--navy)}
 table.tbl .id{font:500 12.5px var(--mono);white-space:nowrap;color:#2D4358}
-table.tbl .reg{font:400 12px/1.45 var(--mono);color:#34495E;min-width:196px;overflow-wrap:anywhere}
-table.tbl .model{font-weight:600;color:var(--navy);min-width:112px;overflow-wrap:anywhere}
-table.tbl .note{font-size:12.5px;color:var(--muted);min-width:140px}
+table.tbl .reg{font:400 12px/1.45 var(--mono);color:#34495E;min-width:158px;overflow-wrap:anywhere}
+table.tbl .model{font-weight:600;color:var(--navy);min-width:94px;overflow-wrap:anywhere}
+table.tbl .note{font-size:12.5px;color:var(--muted);min-width:108px}
 table.tbl td:first-child,table.tbl th:first-child{white-space:nowrap}
-table.tbl td.contract{min-width:128px;font-size:12.5px}
+table.tbl td.contract{min-width:108px;font-size:12.5px}
 table.tbl tr.grp td{background:#F3F8FB;font-weight:700;color:var(--navy);font-size:13px;padding:9px 12px}
 .filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 16px}
 .scroll-hint{display:none}
@@ -478,22 +478,21 @@ details.fold .fold-body{padding:0 16px 16px}
 }
 
 /* ---------- Product thumbnails ---------- */
-.thumb-box{position:relative;display:flex;align-items:center;justify-content:center;width:96px;height:72px;min-height:72px;max-height:72px;border:1px solid var(--line-soft);border-radius:10px;background:#EEF1F5;overflow:hidden}
-.thumb-box img{width:100%;height:100%;min-height:0;max-height:72px;object-fit:contain}
-.thumb-badge{position:absolute;left:4px;bottom:4px;max-width:calc(100% - 8px);padding:2px 5px;border-radius:5px;background:rgba(27,36,48,.82);color:#fff;font-size:9px;font-weight:600;line-height:1.25;white-space:normal;word-break:keep-all;overflow-wrap:break-word}
-table.tbl td.thumb-cell{width:108px}
-.result{grid-template-columns:96px minmax(0,1.5fr) minmax(0,1.2fr) auto}
-.mcard .thumb-box{width:100%;height:150px;min-height:150px;max-height:150px;margin-bottom:14px}
-.mcard .thumb-box img{max-height:150px}
+.thumb-box{position:relative;display:flex;align-items:center;justify-content:center;width:192px;height:144px;min-height:144px;max-height:144px;border:1px solid var(--line-soft);border-radius:10px;background:#EEF1F5;overflow:hidden}
+.thumb-box img{width:100%;height:100%;min-height:0;max-height:144px;object-fit:contain}
+table.tbl td.thumb-cell{width:204px}
+.result{grid-template-columns:192px minmax(0,1.5fr) minmax(0,1.2fr) auto}
+.mcard .thumb-box{width:100%;height:300px;min-height:300px;max-height:300px;margin-bottom:14px}
+.mcard .thumb-box img{max-height:300px}
 @media (max-width:760px){
-  .result{grid-template-columns:76px minmax(0,1fr)}
-  .result .thumb-box{width:76px;height:62px;min-height:62px;max-height:62px}
-  .result .thumb-box img{max-height:62px}
+  .result{grid-template-columns:152px minmax(0,1fr)}
+  .result .thumb-box{width:152px;height:124px;min-height:124px;max-height:124px}
+  .result .thumb-box img{max-height:124px}
   .result .r-reg{grid-column:1/-1}
   table.tbl.cards td.thumb-cell{width:auto;padding:0 0 10px}
   table.tbl.cards td.thumb-cell::before{display:none}
-  table.tbl.cards .thumb-box{width:100%;height:150px;min-height:150px;max-height:150px}
-  table.tbl.cards .thumb-box img{max-height:150px}
+  table.tbl.cards .thumb-box{width:100%;height:300px;min-height:300px;max-height:300px}
+  table.tbl.cards .thumb-box img{max-height:300px}
 }
 
 @media (max-width:640px){
