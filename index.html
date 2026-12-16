@@ -1,57 +1,409 @@
-<!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>아인소닉 조달 | 음향·영상 장비 조달·견적</title>
-<meta name="description" content="아인소닉 조달 사이트. 교회·학교·회의실 음향영상 장비 카테고리와 취급 브랜드, 견적 문의 안내.">
-<style>
-:root{--ink:#1B2430;--bg:#F4F5F7;--amber:#F59E0B;--amber-t:#8A5A00;--dark:#141A22;--mut:#5D6875;--line:#D9DEE6}
-*{box-sizing:border-box}body{margin:0;font-family:"Pretendard","Malgun Gothic",sans-serif;font-size:17.5px;line-height:1.75;color:var(--ink);background:var(--bg)}
-header{background:var(--dark);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-header .logo{font-weight:800;letter-spacing:.04em}header .logo b{color:#F5B544}
-header a{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-.call{background:var(--amber);color:var(--ink)!important;padding:8px 18px;border-radius:999px;font-weight:700}
-.hero{background:var(--dark);color:#fff;padding:56px 20px 64px;text-align:center}
-.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.3;margin:0 0 14px}
-.hero p{color:#C7D0DC;max-width:72ch;margin:0 auto}
-main{max-width:1180px;margin:0 auto;padding:36px 20px 80px}
-h2{font-size:clamp(24px,3.4vw,32px);margin:44px 0 18px}
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.cat{position:relative;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;aspect-ratio:16/9;background:var(--dark)}
-.cat img{width:100%;height:100%;object-fit:cover;display:block}
-.cat span{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;background:linear-gradient(transparent,rgba(10,14,20,.88));font-weight:700;font-size:19px}
-.cat small{display:block;font-weight:400;font-size:14.5px;color:#E4EAF2}
-.search{width:100%;padding:14px 18px;font-size:17.5px;border:2px solid var(--line);border-radius:12px;margin-bottom:18px}
-.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
-.item .brand{color:var(--amber-t);font-weight:700;margin:0;font-size:15px}
-.item h3{margin:4px 0 6px;font-size:20px}.item p{margin:0;color:var(--mut)}
-.item .price{margin-top:12px;color:var(--ink);font-weight:700}
-.bgroup{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
-.bgroup h3{margin:0 0 4px}.bgroup p{margin:0;color:var(--mut)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.step b{color:var(--amber-t)}
-footer{background:var(--dark);color:#C7D0DC;padding:34px 20px;font-size:15px}
-footer a{color:#F5B544}
-.dock{display:none}
-@media(max-width:760px){.dock{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--dark);padding:10px;gap:10px;z-index:9}
-.dock a{flex:1;text-align:center;padding:12px;border-radius:10px;background:var(--amber);color:var(--ink);font-weight:700;text-decoration:none}
-body{padding-bottom:72px}}
-</style></head><body>
-<header><span class="logo">AIN<b>SONIC</b> 조달</span><nav><a href="#cats">카테고리</a> <a href="#items">조달 품목</a> <a href="#brands">취급 브랜드</a> <a class="call" href="tel:+821035996733">견적 문의 010-3599-6733</a></nav></header>
-<section class="hero"><h1>음향·영상 장비 조달, 한곳에서</h1><p>교회·학교·회의실·전관방송 장비의 카테고리와 취급 브랜드를 확인하고, 품목·수량만 알려주시면 견적으로 회신드립니다. 가격은 재고·납기에 따라 달라져 견적 문의로 안내합니다.</p></section>
-<main>
-<h2 id="cats">조달 카테고리</h2><div class="cats"><a class="cat" href="#items"><img src="https://www.ainsonic.com/assets/applets/ent-poly.jpg" alt="회의실·화상회의" loading="lazy"><span>회의실·화상회의<small>회의실 음향·영상</small></span></a><a class="cat" href="#items"><img src="https://www.ainsonic.com/assets/applets/ent-shure.jpg" alt="교회 음향·영상" loading="lazy"><span>교회 음향·영상<small>교회 본당·방송</small></span></a><a class="cat" href="#items"><img src="https://www.ainsonic.com/assets/applets/pa-broadcast.jpg" alt="전관방송·CCTV" loading="lazy"><span>전관방송·CCTV<small>학교·건물 방송</small></span></a><a class="cat" href="#items"><img src="https://www.ainsonic.com/assets/applets/ent-samsung.jpg" alt="대형 디스플레이" loading="lazy"><span>대형 디스플레이<small>LED·사이니지</small></span></a><a class="cat" href="#items"><img src="https://www.ainsonic.com/assets/applets/ent-projector.jpg" alt="프로젝터·스크린" loading="lazy"><span>프로젝터·스크린<small>강당·교육</small></span></a><a class="cat" href="#items"><img src="https://www.ainsonic.com/assets/applets/ent-control.jpg" alt="통합제어" loading="lazy"><span>통합제어<small>터치 패널 제어</small></span></a><a class="cat" href="#items"><img src="https://www.ainsonic.com/assets/applets/ent-turnkey.jpg" alt="턴키 시공" loading="lazy"><span>턴키 시공<small>설계부터 시공까지</small></span></a><a class="cat" href="#items"><img src="https://www.ainsonic.com/assets/applets/pa-cctv.jpg" alt="보안·CCTV" loading="lazy"><span>보안·CCTV<small>카메라·녹화</small></span></a></div>
-<h2 id="items">조달 품목 예시 32종</h2>
-<input class="search" id="q" type="search" placeholder="브랜드·모델명으로 검색 (예: Shure, ATEM, 매트릭스)" aria-label="품목 검색">
-<div class="items" id="grid"><article class="item" data-s="shure mxa920 회의실 천장 어레이 마이크"><p class="brand">Shure</p><h3>MXA920</h3><p>회의실 천장 어레이 마이크</p><p class="price">견적 문의</p></article><article class="item" data-s="shure mxa710 회의실 선형 어레이 마이크"><p class="brand">Shure</p><h3>MXA710</h3><p>회의실 선형 어레이 마이크</p><p class="price">견적 문의</p></article><article class="item" data-s="shure mxa310 회의 테이블 어레이 마이크"><p class="brand">Shure</p><h3>MXA310</h3><p>회의 테이블 어레이 마이크</p><p class="price">견적 문의</p></article><article class="item" data-s="shure ulxd6 / ulxd8 ulx-d 무선 송신기"><p class="brand">Shure</p><h3>ULXD6 / ULXD8</h3><p>ULX-D 무선 송신기</p><p class="price">견적 문의</p></article><article class="item" data-s="shure glx-d+ glxd4+ 수신기"><p class="brand">Shure</p><h3>GLX-D+</h3><p>GLXD4+ 수신기</p><p class="price">견적 문의</p></article><article class="item" data-s="shure psm900 무선 개인 모니터"><p class="brand">Shure</p><h3>PSM900</h3><p>무선 개인 모니터</p><p class="price">견적 문의</p></article><article class="item" data-s="shure mv7 usb 다이내믹 마이크"><p class="brand">Shure</p><h3>MV7</h3><p>USB 다이내믹 마이크</p><p class="price">견적 문의</p></article><article class="item" data-s="shure ua844+ swb 무선 안테나 분배"><p class="brand">Shure</p><h3>UA844+ SWB</h3><p>무선 안테나 분배</p><p class="price">견적 문의</p></article><article class="item" data-s="shure wireless workbench 무선 주파수 관리 소프트웨어"><p class="brand">Shure</p><h3>Wireless Workbench</h3><p>무선 주파수 관리 소프트웨어</p><p class="price">견적 문의</p></article><article class="item" data-s="q-sys core 24f 통합제어"><p class="brand">Q-SYS</p><h3>Core 24f</h3><p>통합제어</p><p class="price">견적 문의</p></article><article class="item" data-s="q-sys nv-32-h 네트워크 비디오 단말기"><p class="brand">Q-SYS</p><h3>NV-32-H</h3><p>네트워크 비디오 단말기</p><p class="price">견적 문의</p></article><article class="item" data-s="arturia minifuse 1 오디오 인터페이스"><p class="brand">Arturia</p><h3>MiniFuse 1</h3><p>오디오 인터페이스</p><p class="price">견적 문의</p></article><article class="item" data-s="blackmagic design atem mini / pro / pro iso 공식 한국어 페이지에서 pdf 다운로드"><p class="brand">Blackmagic Design</p><h3>ATEM Mini / Pro / Pro ISO</h3><p>공식 한국어 페이지에서 PDF 다운로드</p><p class="price">견적 문의</p></article><article class="item" data-s="blackmagic design atem sdi pro / extreme 공식 한국어 페이지에서 pdf 다운로드"><p class="brand">Blackmagic Design</p><h3>ATEM SDI Pro / Extreme</h3><p>공식 한국어 페이지에서 PDF 다운로드</p><p class="price">견적 문의</p></article><article class="item" data-s="blackmagic design atem television studio hd8 / 4k8 공식 한국어 페이지에서 pdf 다운로드"><p class="brand">Blackmagic Design</p><h3>ATEM Television Studio HD8 / 4K8</h3><p>공식 한국어 페이지에서 PDF 다운로드</p><p class="price">견적 문의</p></article><article class="item" data-s="blackmagic design streaming encoder/decoder 4k 스트리밍 인코더"><p class="brand">Blackmagic Design</p><h3>Streaming Encoder/Decoder 4K</h3><p>스트리밍 인코더</p><p class="price">견적 문의</p></article><article class="item" data-s="bolin kbd plus ptz 프로덕션 컨트롤러"><p class="brand">Bolin</p><h3>KBD Plus</h3><p>PTZ 프로덕션 컨트롤러</p><p class="price">견적 문의</p></article><article class="item" data-s="bolin kbd-1010 ptz 리모트 컨트롤러 (2018년판)"><p class="brand">Bolin</p><h3>KBD-1010</h3><p>PTZ 리모트 컨트롤러 (2018년판)</p><p class="price">견적 문의</p></article><article class="item" data-s="aten vm0404ha hdmi 매트릭스 스위치"><p class="brand">ATEN</p><h3>VM0404HA</h3><p>HDMI 매트릭스 스위치</p><p class="price">견적 문의</p></article><article class="item" data-s="aten vm6404hb 스케일러 내장 매트릭스"><p class="brand">ATEN</p><h3>VM6404HB</h3><p>스케일러 내장 매트릭스</p><p class="price">견적 문의</p></article><article class="item" data-s="aten vm3200 / vm3250 32x32 모듈형 매트릭스"><p class="brand">ATEN</p><h3>VM3200 / VM3250</h3><p>32x32 모듈형 매트릭스</p><p class="price">견적 문의</p></article><article class="item" data-s="aten vp2730 7x3 심리스 프레젠테이션 스위치 (2018년판)"><p class="brand">ATEN</p><h3>VP2730</h3><p>7x3 심리스 프레젠테이션 스위치 (2018년판)</p><p class="price">견적 문의</p></article><article class="item" data-s="aten ve1830 hdmi hdbaset 연장기"><p class="brand">ATEN</p><h3>VE1830</h3><p>HDMI HDBaseT 연장기</p><p class="price">견적 문의</p></article><article class="item" data-s="aten ve2812r / ve2812pr hdmi hdbaset 수신기"><p class="brand">ATEN</p><h3>VE2812R / VE2812PR</h3><p>HDMI HDBaseT 수신기</p><p class="price">견적 문의</p></article><article class="item" data-s="aten ve1801aeut / ve1801aust hdbaset-lite 월플레이트"><p class="brand">ATEN</p><h3>VE1801AEUT / VE1801AUST</h3><p>HDBaseT-Lite 월플레이트</p><p class="price">견적 문의</p></article><article class="item" data-s="aten uc3310 uvc 카메라 매트릭스"><p class="brand">ATEN</p><h3>UC3310</h3><p>UVC 카메라 매트릭스</p><p class="price">견적 문의</p></article><article class="item" data-s="aten stream to usb capture uc9020"><p class="brand">ATEN</p><h3>Stream to USB Capture</h3><p>UC9020</p><p class="price">견적 문의</p></article><article class="item" data-s="kanals kpa-150 / 300 / 500 블루투스 믹싱 앰프"><p class="brand">Kanals</p><h3>KPA-150 / 300 / 500</h3><p>블루투스 믹싱 앰프</p><p class="price">견적 문의</p></article><article class="item" data-s="kanals 4채널 디지털 파워앰프 디지털 파워앰프"><p class="brand">Kanals</p><h3>4채널 디지털 파워앰프</h3><p>디지털 파워앰프</p><p class="price">견적 문의</p></article><article class="item" data-s="yamaha dm7 series 디지털 믹서 웹 매뉴얼"><p class="brand">Yamaha</p><h3>DM7 Series</h3><p>디지털 믹서 웹 매뉴얼</p><p class="price">견적 문의</p></article><article class="item" data-s="yamaha dm3 series 디지털 믹서 웹 매뉴얼"><p class="brand">Yamaha</p><h3>DM3 Series</h3><p>디지털 믹서 웹 매뉴얼</p><p class="price">견적 문의</p></article><article class="item" data-s="yamaha dme7 신호 프로세서 웹 매뉴얼"><p class="brand">Yamaha</p><h3>DME7</h3><p>신호 프로세서 웹 매뉴얼</p><p class="price">견적 문의</p></article></div>
-<p>위 품목은 한글 매뉴얼이 확인된 대표 품목입니다. 목록에 없는 모델도 취급 브랜드 범위에서 조달 가능하니 문의해 주세요.</p>
-<h2 id="brands">취급 브랜드</h2><section class="bgroup"><h3>토탈 솔루션</h3><p>Behringer · Bose Professional · Electro-Voice · HK Audio · JBL Professional · QSC · RCF · Yamaha</p></section><section class="bgroup"><h3>스피커·PA</h3><p>Adamson · d&amp;b audiotechnik · Danley Sound Labs · EAW · Genelec · L-Acoustics · Martin Audio · Meyer Sound · NEXO · Tannoy · Turbosound</p></section><section class="bgroup"><h3>믹싱콘솔</h3><p>Allen &amp; Heath · Avid · Calrec · DiGiCo · Lawo · Mackie · Midas · Solid State Logic (SSL) · Soundcraft · Studer</p></section><section class="bgroup"><h3>마이크·무선</h3><p>AKG · Aston Microphones · Audio-Technica · beyerdynamic · DPA · Earthworks · Kanals · Lectrosonics · Musikelement · Neumann · RØDE · Schoeps · Sennheiser · Shure</p></section><section class="bgroup"><h3>레코딩·인터페이스·신스</h3><p>Antelope Audio · Apogee · Arturia · Audient · Focusrite · MOTU · PreSonus · RME · Steinberg · TASCAM · Zoom</p></section><section class="bgroup"><h3>앰프·DSP·프로세서</h3><p>Ashly · BSS Audio · Crown · dbx · Klark Teknik · Lab Gruppen · Lake · LEA Professional · Lexicon · Linea Research · Powersoft · TC Electronic</p></section><section class="bgroup"><h3>영상·방송 장비</h3><p>AVMATRIX · BirdDog · Blackmagic Design · Bolin · Datavideo · GENTREE · Kiloview · Magewell · Marshall Electronics · Panasonic · Roland · Sony · TERIS · TVLogic</p></section><section class="bgroup"><h3>AV 제어·전송</h3><p>AMX · ATEN · Crestron · Extron · Kramer · Lightware</p></section><section class="bgroup"><h3>조명</h3><p>Avolites · Ayrton · ChamSys · Chauvet Professional · Claypaky · Elation · ETC · GLP · MA Lighting · Martin Professional · Robe</p></section><section class="bgroup"><h3>플러그인·소프트웨어</h3><p>FabFilter · iZotope · MeldaProduction · Native Instruments · Plugin Alliance · Slate Digital · Soundtoys · TC Helicon · Universal Audio · Valhalla DSP · Waves</p></section><section class="bgroup"><h3>액세서리·부품</h3><p>Canare · Coolaudio · Furman · Gator Cases · K&amp;M · Mogami · Neutrik · Radial · SKB · Switchcraft</p></section><section class="bgroup"><h3>종합·기타</h3><p>Bugera · DigiTech</p></section>
-<h2>견적 절차</h2><div class="steps">
-<div class="step"><b>1. 문의</b><p>품목·수량·납품 장소를 전화로 알려주세요.</p></div>
-<div class="step"><b>2. 견적 회신</b><p>재고·납기 확인 후 견적서를 보내드립니다.</p></div>
-<div class="step"><b>3. 납품·설치</b><p>납품만 또는 설치·세팅까지 함께 진행합니다.</p></div>
-</div></main>
-<footer>아인소닉 · 경기도 안산시 상록구 예술광장1로 115, 상가동 106호 · <a href="tel:+821035996733">010-3599-6733</a> · <a href="https://www.ainsonic.com/">ainsonic.com</a></footer>
-<div class="dock"><a href="tel:+821035996733">전화 견적 문의</a></div>
-<script>
-const q=document.getElementById('q');q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();document.querySelectorAll('.item').forEach(el=>el.style.display=el.dataset.s.includes(v)?'':'none')});
-</script></body></html>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>학교·관공서 AV 조달 등록 제품 115품목 | 아인소닉 조달·공공</title>
+<meta name="description" content="아인소닉 조달·공공 — 나라장터 종합쇼핑몰 조달 등록 품목 115개(삼아씨디에스 HK Audio 42·AudioGrid 30·LED 6, 유한해은 37)의 조달 구분·식별번호·단가(2026-12-16 조회)를 공개합니다. 계약자는 삼아씨디에스 유한회사와 (유)해은이며, (주)아인소닉은 설치·시공·사후관리 상담을 맡습니다.">
+<link rel="canonical" href="https://bid.ainsonic.com/">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<meta name="theme-color" content="#102A4D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="아인소닉 조달·공공">
+<meta property="og:title" content="학교·관공서 AV 조달 등록 제품 115품목 | 아인소닉 조달·공공">
+<meta property="og:description" content="아인소닉 조달·공공 — 나라장터 종합쇼핑몰 조달 등록 품목 115개(삼아씨디에스 HK Audio 42·AudioGrid 30·LED 6, 유한해은 37)의 조달 구분·식별번호·단가(2026-12-16 조회)를 공개합니다. 계약자는 삼아씨디에스 유한회사와 (유)해은이며, (주)아인소닉은 설치·시공·사후관리 상담을 맡습니다.">
+<meta property="og:url" content="https://bid.ainsonic.com/">
+<meta property="og:image" content="https://bid.ainsonic.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://bid.ainsonic.com/#service","name":"학교·관공서 AV 조달 등록 제품 안내 및 설치·시공 상담","serviceType":"AV 장비 설치·시공·사후관리 상담","provider":{"@id":"https://www.ainsonic.com/#business"},"areaServed":"대한민국","url":"https://bid.ainsonic.com/","description":"아인소닉 조달·공공 — 나라장터 종합쇼핑몰 조달 등록 품목 115개(삼아씨디에스 HK Audio 42·AudioGrid 30·LED 6, 유한해은 37)의 조달 구분·식별번호·단가(2026-12-16 조회)를 공개합니다. 계약자는 삼아씨디에스 유한회사와 (유)해은이며, (주)아인소닉은 설치·시공·사후관리 상담을 맡습니다."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"아인소닉 조달·공공","item":"https://bid.ainsonic.com/"}]},{"@type":"FAQPage","@id":"https://bid.ainsonic.com/#faq","mainEntity":[{"@type":"Question","name":"조달 등록 제품인가요?","acceptedAnswer":{"@type":"Answer","text":"이 사이트에 정리한 115품목은 2026-12-16 나라장터 종합쇼핑몰 조회 기준으로 등록이 확인된 물품입니다. 품목별 조달 구분(다수공급자계약·제3자단가계약 등), 계약종료일, 식별번호를 표에 표기했습니다. 품목마다 조건이 다르므로 표를 확인해 주세요."}},{"@type":"Question","name":"물품 계약자와 설치 업체는 어디인가요?","acceptedAnswer":{"@type":"Answer","text":"물품 계약자(제조·공급)는 삼아씨디에스 유한회사(775-81-00985)와 (유)해은(368-81-02825)입니다. (주)아인소닉은 계약자가 아닌 설치·시공·사후관리 상담 업체입니다. 물품 계약은 조달 등록 계약자와, 설치·시공은 아인소닉과 진행하시면 됩니다."}},{"@type":"Question","name":"AudioGrid는 왜 '오디오그리드'로 검색되지 않나요?","acceptedAnswer":{"@type":"Answer","text":"종합쇼핑몰 등록 품명의 브랜드 자리가 계약자명 '삼아씨디에스'로 등록되어 있어 '삼아씨디에스'로만 검색됩니다. 쇼핑몰에서 '삼아씨디에스'를 검색하시거나 이 사이트의 식별번호(예: S1608 = 25003193)를 알려 주세요."}},{"@type":"Question","name":"표시된 단가는 변동되나요?","acceptedAnswer":{"@type":"Answer","text":"표시 단가는 2026-12-16 나라장터 종합쇼핑몰 표시 단가입니다. 계약 갱신·단가 조정으로 달라질 수 있으므로 견적 요청 시점의 단가를 다시 확인해 안내드립니다."}},{"@type":"Question","name":"견적요청서는 어디로 보내나요?","acceptedAnswer":{"@type":"Answer","text":"견적·견본 요청 페이지(/quote/) 양식 또는 이메일 ainsonicav@gmail.com 으로 보내주시면 견적서로 회신드립니다. 사업자등록증과 보유 등록 서류·실적 등 요청하신 서류를 첨부합니다. 회신 기한은 접수 시 안내드립니다."}},{"@type":"Question","name":"설치 후 관리는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"설치·세팅·시운전 후 사용자 교육과 설치 후 점검 일정을 안내드립니다. 유지관리 범위와 조건은 계약 시 정해 안내드립니다."}}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:wght@600;700&display=swap">
+<link rel="stylesheet" href="./css/site.css">
+</head>
+<body data-base="./">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="아인소닉 조달·공공 홈">
+      <img src="./assets/mark.svg" alt="" width="38" height="38">
+      <span class="brand-text"><b class="brand-name">AINSONIC</b><small class="brand-sub">조달·공공 PROCUREMENT</small></span>
+    </a>
+    <nav class="nav-links" id="menu" aria-label="주 메뉴">
+      <a href="./products/">조달 제품</a>
+      <a href="./#solutions">용도별 구성</a>
+      <a href="./#credentials">사업자·실적</a>
+      <a href="./#process">조달 절차</a>
+      <a class="btn btn-main btn-sm nav-cta" href="./quote/">견적·견본 요청</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="메뉴 열기">
+      <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">AINSONIC PROCUREMENT · SCHOOL &amp; PUBLIC AV</p>
+    <h1>조달 등록 품목 115개, 계약단가 그대로.<br><em>설치·튜닝·사후관리</em>는 아인소닉이 합니다.</h1>
+    <p class="lead">학교·관공서·공공기관의 음향·영상 납품을 위해, 나라장터 종합쇼핑몰에 등록된 삼아씨디에스(HK&nbsp;Audio·AudioGrid)와 유한해은의 115개 품목을 한곳에 정리했습니다. 품목별 조달 구분·식별번호·단가를 먼저 확인하고, 세 번의 클릭으로 같은 구성의 견적을 요청하실 수 있습니다.</p>
+    <div class="hero-cta">
+      <a class="btn btn-main" href="#search">조달 등록 제품 검색</a>
+      <a class="btn btn-ghost" href="#solutions">용도별 구성 보기</a>
+      <a class="btn btn-ghost" href="quote/">견적·견본 요청</a>
+    </div>
+    <div class="hero-strip">
+      <div><b>조달 등록 115품목</b><span>HK Audio 42 · AudioGrid 30 · LED 6 · 해은 37</span></div>
+      <div><b>계약자 (제조·공급)</b><span>삼아씨디에스 유한회사 · (유)해은</span></div>
+      <div><b>설치·시공·사후관리 상담</b><span>(주)아인소닉 — 계약자가 아닙니다</span></div>
+      <div><b>조회일 2026-12-16</b><span>나라장터 종합쇼핑몰 공개 정보 기준</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="products" style="padding-top:34px">
+  <div class="wrap">
+    <div class="notice">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+      <div><b>계약 구조 안내</b> — 아래 품목은 나라장터 종합쇼핑몰에 등록된 물품입니다. 계약자(제조·공급사)는 <b>삼아씨디에스 유한회사</b>와 <b>(유)해은</b>이며, <b>(주)아인소닉은 계약자가 아닌 설치·시공·사후관리 업체</b>입니다. 물품 계약은 조달 등록 계약자와, 설치·시공은 아인소닉과 진행하시면 됩니다.</div>
+    </div>
+
+    <div class="sec-head" style="margin-top:44px">
+      <p class="eyebrow">REGISTERED PRODUCTS</p>
+      <h2>주력 조달 등록 제품</h2>
+      <p>첫 화면에서 조달 가능 여부와 설치 역할을 먼저 확인하실 수 있도록, 주력 2개 라인과 예산 맞춤 대안을 나눠 정리했습니다.</p>
+    </div>
+
+    <div class="cards2">
+      <article class="bcard">
+        <span class="tag">주력 ① · 삼아사운드</span>
+        <h3>HK Audio</h3>
+        <p class="legal">계약자(제조·공급) 삼아씨디에스 유한회사 · 원산지 독일 · 세부품명 스피커(5216151201) 20 · 브래킷(3116259801) 22</p>
+        <div class="metrics">
+          <div class="metric"><b>조달 등록</b><span>42품목 (스피커 20 · 브래킷 22)</span></div>
+          <div class="metric"><b>조달 구분</b><span>다수공급자계약(MAS)</span></div>
+          <div class="metric"><b>계약종료 · 인도조건</b><span>~2027.09.30<br>현장설치도 · 납품기한 60일</span></div>
+          <div class="metric"><b>단가 범위 (2026-12-16)</b><span class="mono"><span class="price-val" data-price-brand="hk-audio">232,000 ~ 15,030,000원</span><span class="price-alt" data-price-brand="hk-audio">견적 문의</span></span></div>
+        </div>
+        <ul class="models" aria-label="대표 모델"><li>VR2-10810</li><li>VR2-11210</li><li>CX 12 L</li><li>C 10</li><li>CS 218</li></ul>
+        <div class="actions">
+          <a class="btn btn-main" href="products/hk-audio/">HK Audio 42품목 보기 →</a>
+          <a class="btn btn-outline" href="quote/?brand=hk-audio">견적 요청</a>
+        </div>
+      </article>
+
+      <article class="bcard">
+        <span class="tag">주력 ② · 삼아씨디에스</span>
+        <h3>AudioGrid 전관방송</h3>
+        <p class="legal">계약자(제조·공급) 삼아씨디에스 유한회사(775-81-00985) · 원산지 대한민국 · 같은 계약자 LED 안내전광판 6품목 별도 탭</p>
+        <div class="metrics">
+          <div class="metric"><b>조달 등록</b><span>전관방송 30 + LED 6품목</span></div>
+          <div class="metric"><b>조달 구분</b><span>다수공급자계약(MAS)</span></div>
+          <div class="metric"><b>계약종료 · 인도조건</b><span>~2027.09.30 (LED ~2029.02.28)<br>현장설치도</span></div>
+          <div class="metric"><b>단가 범위 (2026-12-16)</b><span class="mono"><span class="price-val" data-price-brand="audiogrid">234,000 ~ 10,007,000원</span><span class="price-alt" data-price-brand="audiogrid">견적 문의</span></span></div>
+        </div>
+        <ul class="models" aria-label="대표 모델"><li>S1608</li><li>S0816</li><li>S1400</li><li>T15</li><li>S48</li></ul>
+        <div class="actions">
+          <a class="btn btn-main" href="products/audiogrid/">AudioGrid 30품목 보기 →</a>
+          <a class="btn btn-outline" href="quote/?brand=audiogrid">견적 요청</a>
+        </div>
+      </article>
+    </div>
+
+    <section class="budget" aria-label="예산 맞춤 대안 유한해은">
+      <div>
+        <span class="tag">예산 맞춤 대안</span>
+        <h3>유한해은 — 조달 등록 37품목</h3>
+        <p>예산이 먼저 정해진 현장을 위해, 낮은 가격대부터 시작해 폭넓은 예산 구간을 덮는 유한해은((유)해은) 라인을 함께 소개합니다. 스피커(HERTZ)·앰프(Amplisys)·믹서(Audio-Hertz)·이퀄라이저(DSP-Hertz)·마이크(YM) 37개 품목이 나라장터 종합쇼핑몰에 등록(제3자단가계약·우선(의무)구매대상)되어 있으며, 품목명 ‘해은’으로 검색하실 수 있습니다.</p>
+      </div>
+      <div class="side">
+        <dl>
+          <dt>품목 수</dt><dd>37 (스피커 26 · 앰프 6 · 믹서 2 · 이퀄라이저 2 · 마이크 1)</dd>
+          <dt>조달 구분</dt><dd>제3자단가계약(다수공급자계약) · 우선(의무)구매대상</dd>
+          <dt>단가 범위</dt><dd class="mono"><span class="price-val" data-price-brand="haeun">175,000 ~ 5,200,000원</span><span class="price-alt" data-price-brand="haeun">견적 문의</span></dd>
+          <dt>계약종료 · 인도조건</dt><dd>2027.09.30 · 현장설치도 (YM-01만 하차도)</dd>
+        </dl>
+        <a class="btn btn-outline btn-block" href="products/haeun/">유한해은 37품목 보기 →</a>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section class="sec alt" id="search">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">SEARCH · 115 ITEMS</p>
+      <h2>조달 등록 품목 통합 검색</h2>
+      <p>모델명, 조달 등록 품명, 식별번호, 브랜드로 찾습니다. ‘오디오그리드’·‘전관방송’·‘전광판’·‘해은’ 같은 별칭 검색도 됩니다.</p>
+    </div>
+    <div class="search-panel">
+      <div class="search-row">
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="homeSearch" type="search" placeholder="예: S1608, VR2-10810, 25003193, 삼아씨디에스, 해은" aria-label="조달 등록 품목 검색" autocomplete="off">
+        </div>
+        <a class="btn btn-navy" href="products/">전체 목록 →</a>
+      </div>
+      <div class="chips">
+        <span>빠른 검색</span>
+        <button type="button" data-search-chip="S1608">S1608</button>
+        <button type="button" data-search-chip="VR2-10810">VR2-10810</button>
+        <button type="button" data-search-chip="25003193">25003193</button>
+        <button type="button" data-search-chip="전관방송">전관방송</button>
+        <button type="button" data-search-chip="전광판">전광판</button>
+        <button type="button" data-search-chip="해은">해은</button>
+      </div>
+      <div class="search-meta"><span id="homeMeta" role="status" aria-live="polite"></span><a id="homeMore" href="products/" hidden>전체 보기 →</a></div>
+      <div id="homeResults" class="result-list"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="solutions">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">APPLICATION DIAGRAMS</p>
+      <h2>용도별 추천 구성 — 시스템 블록도</h2>
+      <p>제조사·공급사 공개 자료의 구성을 요약해 아인소닉이 직접 그린 블록도입니다(제조사 도면 복제 아님). 실제 현장은 실사 후 모델·수량을 조정합니다. 조달 등록 품목은 조달 단가 기준, 조달 미등록 품목은 별도 견적으로 안내드립니다.</p>
+    </div>
+    <div class="dia-legend">
+      <span><i style="background:#E2F5F4;border:1px solid #11ADAC"></i>조달 등록 품목</span>
+      <span><i style="background:#FFF4E2;border:1px solid #E3B46A"></i>조달 미등록(별도 견적)</span>
+      <span><i style="background:#F4F8FB;border:1px solid #B9CCDD"></i>음원·구역 등 주변 요소</span>
+      <span>모바일에서는 블록도를 좌우로 밀어 크게 볼 수 있습니다.</span>
+    </div>
+    <div class="sol-grid">
+      <article class="sol">
+        <div class="sol-head"><h3>체육관 · 실내 스포츠홀</h3></div>
+        <p class="sol-sub">HK Audio VORTIS 2 계열 — 제조사 시스템 제안 요약</p>
+        <div class="diagram"><svg viewBox="0 0 680 318" role="img" aria-label="체육관 시스템 블록도: 음원·마이크, 믹서·프리앰프, 2채널 앰프를 거쳐 관중석 좌우 2존의 VR2-11214 스피커 4통으로 연결되는 구성" font-family="'IBM Plex Sans KR','Pretendard',sans-serif"><defs><marker id="arGym" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F7091"/></marker></defs><text x="16" y="26" text-anchor="start" font-size="12" font-weight="500" fill="#526B85">음원 → 2채널 앰프 → 관중석 2존 (각 2통) — HK Audio 제조사 제안 요약 · 아인소닉 재구성</text><rect x="16" y="112" width="112" height="62" rx="10" fill="#F4F8FB" stroke="#B9CCDD" stroke-width="1.8"/><text x="72.0" y="140.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">음원·마이크</text><text x="72.0" y="157.0" text-anchor="middle" font-size="12" fill="#526B85">현장 입력</text><rect x="154" y="112" width="120" height="62" rx="10" fill="#F4F8FB" stroke="#B9CCDD" stroke-width="1.8"/><text x="214.0" y="140.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">믹서·프리앰프</text><text x="214.0" y="157.0" text-anchor="middle" font-size="12" fill="#526B85">입력 선택·레벨</text><rect x="300" y="112" width="146" height="62" rx="10" fill="#FFF4E2" stroke="#E3B46A" stroke-width="1.8"/><text x="373.0" y="133.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">앰프 2채널</text><text x="373.0" y="149.0" text-anchor="middle" font-size="12" fill="#526B85">Lab.gruppen IPD 2400</text><text x="373.0" y="164.0" text-anchor="middle" font-size="12" fill="#526B85">조달 미등록 · 별도 견적</text><rect x="484" y="22" width="182" height="78" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="575.0" y="51.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">VR2-11214 ×2</text><text x="575.0" y="67.0" text-anchor="middle" font-size="12" fill="#526B85">관중석 Zone 1·2</text><text x="575.0" y="82.0" text-anchor="middle" font-size="12" fill="#526B85">조달 등록 스피커</text><rect x="484" y="182" width="182" height="78" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="575.0" y="211.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">VR2-11214 ×2</text><text x="575.0" y="227.0" text-anchor="middle" font-size="12" fill="#526B85">관중석 Zone 3·4</text><text x="575.0" y="242.0" text-anchor="middle" font-size="12" fill="#526B85">조달 등록 스피커</text><path d="M128,143 H150" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arGym)"/><path d="M274,143 H296" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arGym)"/><path d="M446,132 H464 V61 H480" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arGym)"/><path d="M446,154 H464 V221 H480" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arGym)"/><text x="16" y="284" text-anchor="start" font-size="12" font-weight="500" fill="#526B85">부속: U Bracket VR 11214 ×4 (조달 등록 브래킷 #35)</text><text x="16" y="302" text-anchor="start" font-size="11" font-weight="500" fill="#5A6E84">출력·수량은 제조사 공개 시스템 제안 기준. 조달 단가는 2026-12-16 조회.</text></svg></div>
+        <ul class="models-list">
+          <li><span class="dot"></span><span><b>VR2-11214 ×4</b> (관중석 2존 × 2통) · <b>U Bracket VR 11214 ×4</b> — 조달 등록 스피커·브래킷</span></li>
+          <li><span class="dot"></span><span>앰프 2채널(Lab.gruppen IPD 2400) — 조달 미등록 · 별도 견적</span></li>
+          <li><span class="dot"></span><span>대공간 시공 사례(아호른 슈포르트파르크)는 VR2-11210 다수 + VR2-10810 100V 조합 — 같은 계열 조달 품목으로 대응</span></li>
+        </ul>
+        <p class="note">제조사 브로셔의 1세대 VR 11214 제안을 조달 등록 후속 기종 VR2-11214 기준으로 정리했습니다. 실제 수량·모델은 실사 후 확정합니다.</p>
+        <div class="actions"><a class="btn btn-main btn-sm" href="quote/?brand=hk-audio&amp;item=VR2-11214&amp;id=25696817">이 구성 견적 요청 →</a></div>
+      </article>
+
+      <article class="sol">
+        <div class="sol-head"><h3>극장 · 공연장</h3></div>
+        <p class="sol-sub">HK Audio VORTIS 2 — 본당·갤러리·로비 3구역 제조사 제안 요약</p>
+        <div class="diagram"><svg viewBox="0 0 680 340" role="img" aria-label="극장 시스템 블록도: 음원·콘솔과 2채널 앰프에서 센터 클러스터 VR2-11210 3통, 갤러리 딜레이 VR2-10810 4통, 로비 VR2-10810 4통으로 나뉘는 구성" font-family="'IBM Plex Sans KR','Pretendard',sans-serif"><defs><marker id="arThe" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F7091"/></marker></defs><text x="16" y="26" text-anchor="start" font-size="12" font-weight="500" fill="#526B85">본당·갤러리·로비 3구역 — HK Audio VORTIS 제안 요약</text><rect x="16" y="122" width="114" height="62" rx="10" fill="#F4F8FB" stroke="#B9CCDD" stroke-width="1.8"/><text x="73.0" y="150.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">음원·콘솔</text><text x="73.0" y="167.0" text-anchor="middle" font-size="12" fill="#526B85">무대·재생 음원</text><rect x="162" y="122" width="150" height="62" rx="10" fill="#FFF4E2" stroke="#E3B46A" stroke-width="1.8"/><text x="237.0" y="143.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">앰프 2채널 ×2</text><text x="237.0" y="159.0" text-anchor="middle" font-size="12" fill="#526B85">Lab.gruppen IPD 2400</text><text x="237.0" y="174.0" text-anchor="middle" font-size="12" fill="#526B85">조달 미등록 · 별도 견적</text><rect x="392" y="18" width="274" height="76" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="529.0" y="46.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">센터 클러스터 VR2-11210 ×3</text><text x="529.0" y="62.0" text-anchor="middle" font-size="12" fill="#526B85">Cluster Plate + 확장 플레이트</text><text x="529.0" y="77.0" text-anchor="middle" font-size="12" fill="#526B85">조달 등록 스피커·브래킷</text><rect x="392" y="116" width="274" height="76" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="529.0" y="144.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">갤러리 딜레이 VR2-10810 ×4</text><text x="529.0" y="160.0" text-anchor="middle" font-size="12" fill="#526B85">후방 갤러리 구역</text><text x="529.0" y="175.0" text-anchor="middle" font-size="12" fill="#526B85">조달 등록 스피커</text><rect x="392" y="214" width="274" height="76" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="529.0" y="242.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">로비 VR2-10810 ×4</text><text x="529.0" y="258.0" text-anchor="middle" font-size="12" fill="#526B85">로비·입구 구역</text><text x="529.0" y="273.0" text-anchor="middle" font-size="12" fill="#526B85">조달 등록 스피커</text><path d="M130,153 H158" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arThe)"/><path d="M312,143 H344 V56 H388" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arThe)"/><path d="M312,153 H388" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arThe)"/><path d="M312,163 H344 V252 H388" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arThe)"/><text x="16" y="312" text-anchor="start" font-size="12" font-weight="500" fill="#526B85">센터 3통은 Cluster Plate VORTIS (2) 0°/10° + 확장 플레이트로 조립합니다.</text><text x="16" y="330" text-anchor="start" font-size="11" font-weight="500" fill="#5A6E84">제조사 제안의 서브우퍼(IL 115 Sub)와 앰프는 조달 미등록으로 별도 견적입니다.</text></svg></div>
+        <ul class="models-list">
+          <li><span class="dot"></span><span><b>VR2-11210 ×3</b> (센터 클러스터) · <b>VR2-10810 ×4</b> (갤러리 딜레이) · <b>VR2-10810 ×4</b> (로비) — 조달 등록 스피커</span></li>
+          <li><span class="dot"></span><span>클러스터 부속: Cluster Plate VORTIS (2) 0°/10° + 확장 플레이트 — 조달 등록 브래킷</span></li>
+          <li><span class="dot"></span><span>앰프 IPD 2400 ×2, 서브우퍼 IL 115 Sub ×2 — 조달 미등록 · 별도 견적</span></li>
+        </ul>
+        <p class="note">3통 이상 클러스터는 플레이트와 확장 플레이트를 함께 씁니다. 실제 수량·모델은 실사 후 확정합니다.</p>
+        <div class="actions"><a class="btn btn-main btn-sm" href="quote/?brand=hk-audio&amp;item=VR2-11210&amp;id=25696816">이 구성 견적 요청 →</a></div>
+      </article>
+
+      <article class="sol">
+        <div class="sol-head"><h3>학교 · 교육기관</h3></div>
+        <p class="sol-sub">AudioGrid 전관방송 — 8원화 방송 제조사 어플리케이션 요약</p>
+        <div class="diagram"><svg viewBox="0 0 700 372" role="img" aria-label="학교 전관방송 블록도: 리모트 마이크 T15, 컨트롤러 S1608, 매트릭스 S0816, 앰프 S1400이 교실·운동장·식당 등 8원화 방송 구역으로 연결되는 구성" font-family="'IBM Plex Sans KR','Pretendard',sans-serif"><defs><marker id="arSch" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F7091"/></marker></defs><text x="16" y="20" text-anchor="start" font-size="12" font-weight="500" fill="#526B85">교육기관 전관방송 — 8원화 방송 (삼아씨디에스 AudioGrid 카달로그 요약 · 아인소닉 재구성)</text><rect x="14" y="32" width="152" height="58" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="90.0" y="58.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">T15 리모트마이크</text><text x="90.0" y="75.0" text-anchor="middle" font-size="12" fill="#526B85">×2 · DATA 방식</text><rect x="214" y="32" width="180" height="58" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="304.0" y="58.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S1608 컨트롤러</text><text x="304.0" y="75.0" text-anchor="middle" font-size="12" fill="#526B85">16채널 메인</text><rect x="452" y="32" width="156" height="58" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="530.0" y="58.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S0816 매트릭스</text><text x="530.0" y="75.0" text-anchor="middle" font-size="12" fill="#526B85">스피커 16 · 라인체커</text><rect x="14" y="128" width="152" height="50" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="90.0" y="150.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S48 소프트웨어</text><text x="90.0" y="167.0" text-anchor="middle" font-size="12" fill="#526B85">기본</text><rect x="214" y="128" width="180" height="50" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="304.0" y="150.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S11 전원공급장치</text><text x="304.0" y="167.0" text-anchor="middle" font-size="12" fill="#526B85">8채널 · 배터리 충전 포함</text><rect x="452" y="132" width="156" height="58" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="530.0" y="158.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S1400 앰프</text><text x="530.0" y="175.0" text-anchor="middle" font-size="12" fill="#526B85">4ch × 350W · 100V</text><rect x="150" y="254" width="266" height="80" rx="10" fill="#F4F8FB" stroke="#B9CCDD" stroke-width="1.8"/><text x="283.0" y="284.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">교실 · 교무실 · 교장실</text><text x="283.0" y="300.0" text-anchor="middle" font-size="12" fill="#526B85">1·2·3학년 8원화 방송</text><text x="283.0" y="315.0" text-anchor="middle" font-size="12" fill="#526B85">교무실·실험실·교장실 포함</text><rect x="436" y="254" width="248" height="80" rx="10" fill="#F4F8FB" stroke="#B9CCDD" stroke-width="1.8"/><text x="560.0" y="284.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">운동장 · 식당 · 실험실</text><text x="560.0" y="300.0" text-anchor="middle" font-size="12" fill="#526B85">예약방송(시험·종소리)</text><text x="560.0" y="315.0" text-anchor="middle" font-size="12" fill="#526B85">비상방송 · 일반방송</text><path d="M166,61 H210" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arSch)"/><path d="M166,153 H188 V90" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M188,90 V92 H210" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arSch)"/><path d="M304,128 V92" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arSch)"/><path d="M394,61 H448" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arSch)"/><path d="M530,90 V128" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arSch)"/><path d="M530,190 V218" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M283,218 V250" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arSch)"/><path d="M530,218 V250" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arSch)"/><path d="M283,218 H530" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="356" text-anchor="start" font-size="12" font-weight="500" fill="#526B85">S1608 · S0816 · S1400 · S11 · T15 · S48 모두 조달 등록 30품목 안에 있습니다. 스피커는 현장 구성입니다.</text></svg></div>
+        <ul class="models-list">
+          <li><span class="dot"></span><span><b>S1608 ×1 · S0816 ×1 · S1400 ×1 · S11 ×1 · T15 ×2 · S48</b> — 전량 조달 등록(AudioGrid 30품목 내)</span></li>
+          <li><span class="dot"></span><span>존 구성: 1·2·3학년 / 교무실 / 실험실 / 교장실 / 운동장 / 식당 (8원화), 예약·비상·일반·리모트 방송</span></li>
+          <li><span class="dot"></span><span>학교 강당·공연장은 HK Audio COSMO C 6·C 8·C 10 + CF 118 + CONTOUR X CX 딜레이 조합이 제조사 공개 사례의 기본형</span></li>
+        </ul>
+        <p class="note">스피커는 현장 구성이며 조달 등록 목록에 포함되지 않습니다. 실제 존·수량은 실사 후 확정합니다.</p>
+        <div class="actions"><a class="btn btn-main btn-sm" href="quote/?brand=audiogrid&amp;item=S1608&amp;id=25003193">이 구성 견적 요청 →</a></div>
+      </article>
+
+      <article class="sol">
+        <div class="sol-head"><h3>관공서 · 상업시설</h3></div>
+        <p class="sol-sub">AudioGrid 전관방송 — 회의실·로비·주차장 다원화 방송 요약</p>
+        <div class="diagram"><svg viewBox="0 0 700 372" role="img" aria-label="관공서·상업시설 전관방송 블록도: 리모트 마이크 T15, 컨트롤러 S1608 2대, 매트릭스 S0816, 앰프 S1400 2대가 회의실·로비·주차장·체육관 등 구역으로 연결되는 구성" font-family="'IBM Plex Sans KR','Pretendard',sans-serif"><defs><marker id="arOff" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F7091"/></marker></defs><text x="16" y="20" text-anchor="start" font-size="12" font-weight="500" fill="#526B85">관공서·상업시설 전관방송 — 회의실·로비·주차장 다원화 방송 (삼아씨디에스 카달로그 요약)</text><rect x="14" y="32" width="152" height="58" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="90.0" y="58.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">T15 리모트마이크</text><text x="90.0" y="75.0" text-anchor="middle" font-size="12" fill="#526B85">×2 · 우선순위 관제</text><rect x="210" y="32" width="184" height="58" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="302.0" y="58.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S1608 컨트롤러</text><text x="302.0" y="75.0" text-anchor="middle" font-size="12" fill="#526B85">×2 · 16채널 입력·8채널 출력</text><rect x="446" y="32" width="160" height="58" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="526.0" y="58.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S0816 매트릭스</text><text x="526.0" y="75.0" text-anchor="middle" font-size="12" fill="#526B85">×1 · 스피커 16</text><rect x="14" y="128" width="152" height="50" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="90.0" y="150.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S48 소프트웨어</text><text x="90.0" y="167.0" text-anchor="middle" font-size="12" fill="#526B85">기본</text><rect x="446" y="132" width="160" height="58" rx="10" fill="#E2F5F4" stroke="#11ADAC" stroke-width="1.8"/><text x="526.0" y="158.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">S1400 앰프</text><text x="526.0" y="175.0" text-anchor="middle" font-size="12" fill="#526B85">×2 · 4ch × 350W · 100V</text><rect x="128" y="254" width="244" height="82" rx="10" fill="#F4F8FB" stroke="#B9CCDD" stroke-width="1.8"/><text x="250.0" y="285.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">회의실 #1·#2 · 복도</text><text x="250.0" y="301.0" text-anchor="middle" font-size="12" fill="#526B85">로비 · 화장실</text><text x="250.0" y="316.0" text-anchor="middle" font-size="12" fill="#526B85">회의실 2실 포함 다원화 방송</text><rect x="404" y="254" width="280" height="82" rx="10" fill="#F4F8FB" stroke="#B9CCDD" stroke-width="1.8"/><text x="544.0" y="285.0" text-anchor="middle" font-size="15" font-weight="700" fill="#102A4D">식당 · 주차장 · 체육관 · 숙소</text><text x="544.0" y="301.0" text-anchor="middle" font-size="12" fill="#526B85">7~10존 다원화 방송</text><text x="544.0" y="316.0" text-anchor="middle" font-size="12" fill="#526B85">P형·R형 화재 수신반 연동(카달로그 기준)</text><path d="M166,61 H206" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arOff)"/><path d="M166,153 H188 V90" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M188,90 V92 H206" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arOff)"/><path d="M394,61 H442" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arOff)"/><path d="M526,90 V128" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arOff)"/><path d="M526,190 V218" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M250,218 V250" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arOff)"/><path d="M526,218 V250" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arOff)"/><path d="M250,218 H526" fill="none" stroke="#4F7091" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="356" text-anchor="start" font-size="12" font-weight="500" fill="#526B85">7~10존 다원화 방송, T15 우선순위 관제방송, 화재 시 층별 비상방송 대응 구성입니다.</text></svg></div>
+        <ul class="models-list">
+          <li><span class="dot"></span><span><b>S1608 ×2 · S0816 ×1 · S1400 ×2 · T15 ×2 · S48</b> — 전량 조달 등록(AudioGrid 30품목 내)</span></li>
+          <li><span class="dot"></span><span>존 구성(카달로그): 회의실 #1·#2 / 복도·화장실 / 로비 / 식당·주차장 / 체육관(GYM)·숙소 등 7~10존</span></li>
+          <li><span class="dot"></span><span>T15 우선순위 관제방송, 화재 시 건물·층별 비상방송, P형·R형 수신반 연결</span></li>
+        </ul>
+        <p class="note">관공서 회의실 단독 구성은 제조사 공개 자료가 없어, 위 구성을 바탕으로 현장 실사 후 별도 설계합니다.</p>
+        <div class="actions"><a class="btn btn-main btn-sm" href="quote/?brand=audiogrid&amp;item=S1608&amp;id=25003193">이 구성 견적 요청 →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">3-CLICK QUOTE FLOW</p>
+      <h2>3클릭 견적 동선 — “조달 가능 + 설치 가능” 확인부터 견적 요청까지</h2>
+      <p>확인만 원하시는 담당자는 첫 화면(클릭 0)에서 조달 확인 카드로 이미 확인을 마치실 수 있습니다. 견적 요청까지 세 번의 클릭이면 됩니다.</p>
+    </div>
+    <div class="flow">
+      <div class="flow-step">
+        <span class="click">CLICK 0 · 도착</span>
+        <h3>첫 화면 조달 확인 카드</h3>
+        <p>등록처(나라장터 종합쇼핑몰)·조달 구분·계약종료·인도조건·계약자·아인소닉의 설치 역할을 스크롤 전에 확인합니다.</p>
+      </div>
+      <div class="flow-step">
+        <span class="click">CLICK 1 · 브랜드 카드</span>
+        <h3>HK Audio 또는 AudioGrid 페이지</h3>
+        <p>주력 카드를 눌러 대표 모델의 규격·단가·식별번호와 브랜드별 조달 확인 카드, 구성 블록도를 봅니다.</p>
+      </div>
+      <div class="flow-step">
+        <span class="click">CLICK 2 · 품목 확인</span>
+        <h3>전체 품목 표 또는 통합 검색</h3>
+        <p>브랜드 페이지 표에서 조달 등록 품명·식별번호·단가를 확인하거나, 홈 검색창에 모델명을 한 번 입력합니다.</p>
+      </div>
+      <div class="flow-step">
+        <span class="click">CLICK 3 · 견적 요청</span>
+        <h3>[견적 요청] → 자동 채움</h3>
+        <p>행 오른쪽 버튼을 누르면 견적 폼에 브랜드·모델·식별번호·단가·계약자가 자동으로 채워집니다. 수량·설치 장소·희망 납기만 입력하시면 됩니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="credentials">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">COMPANY &amp; CREDENTIALS</p>
+      <h2>사업자 정보와 납품 실적</h2>
+      <p>확인된 정보만 적었습니다. 자격·등록 서류와 실적증명서는 보유·발급 가능 여부를 확인해 견적 회신 시 첨부합니다.</p>
+    </div>
+    <div class="fact-grid">
+      <div class="panel">
+        <h3>사업자 정보</h3>
+        <dl class="kv">
+          <dt>상호</dt><dd>(주)아인소닉</dd>
+          <dt>대표</dt><dd>박인호</dd>
+          <dt>사업자등록번호</dt><dd class="mono">750-11-00912</dd>
+          <dt>주소</dt><dd>경기도 안산시 상록구 예술광장1로 115, 상가동 106호</dd>
+          <dt>전화</dt><dd><a href="tel:01035996733">010-3599-6733</a></dd>
+          <dt>이메일</dt><dd><a href="mailto:ainsonicav@gmail.com">ainsonicav@gmail.com</a></dd>
+          <dt>홈페이지</dt><dd><a href="https://www.ainsonic.com/" rel="noopener">www.ainsonic.com</a></dd>
+          <dt>조달 계약자</dt><dd>삼아씨디에스 유한회사(775-81-00985) · (유)해은(368-81-02825)<br><span class="muted small">(주)아인소닉은 종합쇼핑몰 계약자가 아닌 설치·시공·사후관리 상담 업체입니다.</span></dd>
+        </dl>
+        <ul class="check-list" style="margin-top:18px">
+          <li>현장 실사 → 배선·랙 → 설치·지향 설정 → 튜닝·시운전 → 사용자 교육 → 설치 후 점검</li>
+          <li>전북 지역 현장에서 (유)해은과 시공 협력 경험</li>
+          <li>수도권·경기 현장 설치·시공 상담</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>납품 실적 <span class="muted small" style="font-weight:400">— 보유 기록 기준</span></h3>
+        <div class="table-wrap" style="border-radius:10px">
+          <table class="tbl tbl-compact" style="min-width:440px">
+            <thead><tr><th scope="col">구분</th><th scope="col">기관·기업</th><th scope="col">내용</th><th scope="col">연도</th></tr></thead>
+            <tbody>
+              <tr><td>공공·기관</td><td>한국전력 국제원자력대학원대학교</td><td>음향·영상장비 납품·설치</td><td class="mono">2019~</td></tr>
+              <tr><td>공공·기관</td><td>경남유아교육원</td><td>대강당 음향·영상 시스템 공사</td><td class="mono">2023</td></tr>
+              <tr><td>공공·기관</td><td>부산시청</td><td>화상회의시스템 유지보수</td><td class="mono">2016</td></tr>
+              <tr><td>공공·기관</td><td>군 교육기관</td><td>음향장비 납품·교체</td><td class="mono">2023</td></tr>
+              <tr><td>공공·기관</td><td>군 사령부</td><td>사이버네트워크센터 음향기기 설치</td><td class="mono">2019</td></tr>
+              <tr><td>기업</td><td>삼성전기</td><td>회의실 AV·CCTV 설치 및 유지보수</td><td class="mono">2020~</td></tr>
+              <tr><td>기업</td><td>SK케미칼</td><td>화상회의 시스템 구축</td><td class="mono">2024</td></tr>
+              <tr><td>기업</td><td>SK어드밴스드</td><td>영상시스템 설치</td><td class="mono">2023</td></tr>
+              <tr><td>기업</td><td>LG헬로비전</td><td>CCTV 시스템 설치</td><td class="mono">2022</td></tr>
+              <tr><td>기업</td><td>진해연세병원</td><td>주차관제 시스템</td><td class="mono">2017</td></tr>
+              <tr><td>기업</td><td>LG전자</td><td>영상장비 구매·설치</td><td class="mono">2016</td></tr>
+              <tr><td>기업</td><td>두산모트롤</td><td>영상장비 유지보수</td><td class="mono">2015</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small muted" style="margin-top:10px">기관·기업명과 연도는 보유 기록 기준입니다. 상세 실적증명서 발급 가능 여부와 공개 범위는 요청 시 확인해 안내드립니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">PROCUREMENT PROCESS</p>
+      <h2>조달 절차 — 요청 접수부터 검수·정산까지</h2>
+      <p>나라장터 견적요청·입찰공고, 학교장터 요청, 이메일 견적요청서 모두 같은 순서로 진행합니다.</p>
+    </div>
+    <ol class="process">
+      <li><b>요청 접수</b><span>나라장터·학교장터 요청 확인 또는 이메일·견적 폼 접수</span></li>
+      <li><b>서류·규격 검토</b><span>공고문·규격서·과업지시서 확인, 품목·수량·납기 확인 및 필요 시 질의</span></li>
+      <li><b>견적서 회신</b><span>조달 등록 품목은 계약단가 기준, 설치·시공은 범위를 나눠 견적서 작성. 사업자등록증·보유 등록증·실적 첨부</span></li>
+      <li><b>계약·납품·설치</b><span>계약 체결 후 납품·시공, 현장 실사·배선·세팅·시운전</span></li>
+      <li><b>검수·정산</b><span>발주기관 검수 후 세금계산서 발행</span></li>
+    </ol>
+    <div class="callout"><b>견적요청서(과업지시서)를 이메일로 보내주시면</b> 견적서 양식에 사업자등록증과 보유 등록증·실적을 첨부해 회신합니다. 세부 절차와 회신 기한은 접수 시 확인해 안내드립니다. 이메일 <a href="mailto:ainsonicav@gmail.com">ainsonicav@gmail.com</a> · 전화 <a href="tel:01035996733">010-3599-6733</a>.</div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>자주 묻는 질문</h2>
+    </div>
+    <div class="faq">
+<details><summary>조달 등록 제품인가요?</summary><div class="a"><p>이 사이트에 정리한 115품목은 2026-12-16 나라장터 종합쇼핑몰 조회 기준으로 등록이 확인된 물품입니다. 품목별 조달 구분(다수공급자계약·제3자단가계약 등), 계약종료일, 식별번호를 표에 표기했습니다. 품목마다 조건이 다르므로 표를 확인해 주세요.</p></div></details>
+<details><summary>물품 계약자와 설치 업체는 어디인가요?</summary><div class="a"><p>물품 계약자(제조·공급)는 삼아씨디에스 유한회사(775-81-00985)와 (유)해은(368-81-02825)입니다. (주)아인소닉은 계약자가 아닌 설치·시공·사후관리 상담 업체입니다. 물품 계약은 조달 등록 계약자와, 설치·시공은 아인소닉과 진행하시면 됩니다.</p></div></details>
+<details><summary>AudioGrid는 왜 &#x27;오디오그리드&#x27;로 검색되지 않나요?</summary><div class="a"><p>종합쇼핑몰 등록 품명의 브랜드 자리가 계약자명 &#x27;삼아씨디에스&#x27;로 등록되어 있어 &#x27;삼아씨디에스&#x27;로만 검색됩니다. 쇼핑몰에서 &#x27;삼아씨디에스&#x27;를 검색하시거나 이 사이트의 식별번호(예: S1608 = 25003193)를 알려 주세요.</p></div></details>
+<details><summary>표시된 단가는 변동되나요?</summary><div class="a"><p>표시 단가는 2026-12-16 나라장터 종합쇼핑몰 표시 단가입니다. 계약 갱신·단가 조정으로 달라질 수 있으므로 견적 요청 시점의 단가를 다시 확인해 안내드립니다.</p></div></details>
+<details><summary>견적요청서는 어디로 보내나요?</summary><div class="a"><p>견적·견본 요청 페이지(/quote/) 양식 또는 이메일 ainsonicav@gmail.com 으로 보내주시면 견적서로 회신드립니다. 사업자등록증과 보유 등록 서류·실적 등 요청하신 서류를 첨부합니다. 회신 기한은 접수 시 안내드립니다.</p></div></details>
+<details><summary>설치 후 관리는 어떻게 되나요?</summary><div class="a"><p>설치·세팅·시운전 후 사용자 교육과 설치 후 점검 일정을 안내드립니다. 유지관리 범위와 조건은 계약 시 정해 안내드립니다.</p></div></details>
+</div>
+  </div>
+</section>
+
+<section class="sec alt" id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>견적요청서를 보내주시면 조달 등록 단가 기준으로 회신드립니다</h2>
+        <p>품명·수량·납기·설치 장소를 알려주시면 조달 등록 품목은 계약단가 기준으로, 설치·시공은 범위를 나눠 견적서로 안내드립니다.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-main" href="quote/">견적·견본 요청 →</a>
+        <a class="btn btn-ghost" href="mailto:ainsonicav@gmail.com">이메일 보내기</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="fbrand"><img src="./assets/mark.svg" alt="" width="34" height="34"><div><b>AINSONIC</b><small>조달·공공 PROCUREMENT</small></div></div>
+        <p style="margin-bottom:12px">학교·관공서·공공기관의 음향·영상 조달 등록 품목 안내와 설치·시공·사후관리 상담을 제공합니다.</p>
+        <div class="notice-dark"><b>조달청·나라장터 공식 사이트가 아닙니다.</b> 이 사이트는 (주)아인소닉이 운영하는 안내 페이지입니다. 조달 등록 정보와 단가는 2026-12-16 나라장터 종합쇼핑몰 공개 정보 기준이며, 계약 갱신·단가 조정으로 달라질 수 있습니다.</div>
+      </div>
+      <div>
+        <h4>조달 등록 제품</h4>
+        <ul>
+          <li><a href="./products/">조달 등록 제품 전체 (115품목)</a></li>
+          <li><a href="./products/hk-audio/">HK Audio — 42품목</a></li>
+          <li><a href="./products/audiogrid/">AudioGrid 전관방송 — 30품목</a></li>
+          <li><a href="./products/audiogrid/#led">LED 안내전광판 — 6품목</a></li>
+          <li><a href="./products/haeun/">유한해은 — 예산 맞춤 대안 37품목</a></li>
+          <li><a href="./quote/">견적·견본 요청</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>사업자 정보</h4>
+        <ul>
+          <li>(주)아인소닉 · 대표 박인호</li>
+          <li>사업자등록번호 750-11-00912</li>
+          <li>경기도 안산시 상록구 예술광장1로 115, 상가동 106호</li>
+          <li>TEL <a href="tel:01035996733">010-3599-6733</a></li>
+          <li><a href="mailto:ainsonicav@gmail.com">ainsonicav@gmail.com</a></li>
+          <li><a href="https://www.ainsonic.com/" rel="noopener">www.ainsonic.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="cross">교회·어린이집·기업 회의실 상담 → <a href="https://www.ainsonic.com/" rel="noopener">www.ainsonic.com</a></div>
+      <div>계약 구조: 물품 계약자(제조·공급) 삼아씨디에스 유한회사(775-81-00985) · (유)해은(368-81-02825) / 설치·시공·사후관리 상담 (주)아인소닉. (주)아인소닉은 나라장터 종합쇼핑몰 계약자가 아닙니다.</div>
+      <div>© 2026 AINSONIC · <a href="https://www.ainsonic.com/privacy.html" rel="noopener">개인정보처리방침</a> · 조회 기준일 2026-12-16</div>
+    </div>
+  </div>
+</footer>
+<script src="./js/site.js" defer></script>
+</body>
+</html>
