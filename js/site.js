@@ -670,6 +670,61 @@
     });
   }
 
+  /* ---------- 공공기관 규격서·비교견적 6항목 요청 폼 ---------- */
+  function initRfi() {
+    var form = document.getElementById('rfiForm');
+    if (!form) return;
+    var status = document.getElementById('rfiStatus');
+    var summary = document.getElementById('rfiSummary');
+    var copyBtn = document.getElementById('rfiCopy');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+      var typeEl = document.getElementById('rfiType');
+      var typeLabel = typeEl ? typeEl.options[typeEl.selectedIndex].textContent : '';
+      var docs = Array.prototype.map.call(
+        form.querySelectorAll('input[name="rfiDocs"]:checked'),
+        function (el) { return el.value; }
+      );
+      var lines = [];
+      lines.push('[공공기관 규격서·비교견적 요청]');
+      lines.push('1. 기관명 및 부서명: ' + v('rfiOrg'));
+      lines.push('2. 사업 유형: ' + typeLabel);
+      lines.push('3. 공간 규모 및 용도: ' + v('rfiSpace'));
+      lines.push('4. 예산 범위 및 집행 시기: ' + v('rfiBudget'));
+      lines.push('5. 필요 서류: ' + (docs.length ? docs.join(', ') : '선택 없음 (견적서만 요청)'));
+      lines.push('6. 담당자: ' + v('rfiName') + ' / ' + v('rfiPhone') + ' / ' + v('rfiEmail'));
+      lines.push('');
+      lines.push('※ 모든 견적은 부가세 별도 기준입니다(공공기관 요청 시 부가세 포함 총액 병기).');
+      lines.push('(위 내용은 bid.ainsonic.com 공공기관 규격서·비교견적 요청 양식에서 작성되었습니다.)');
+
+      var subject = '[규격서·비교견적 요청] ' + (v('rfiOrg') || '공공기관') + ' — ' + typeLabel;
+      var body = lines.join('\n');
+      var mailto = 'mailto:ainsonicav@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+      status.hidden = false;
+      status.className = 'form-status';
+      status.innerHTML = '메일 앱이 열리면 내용을 확인한 뒤 <b>보내기</b>를 눌러 주세요. ' +
+        '메일 앱이 열리지 않으면 아래 내용을 복사해 <a href="mailto:ainsonicav@gmail.com">ainsonicav@gmail.com</a> 으로 보내 주세요.';
+      summary.hidden = false;
+      summary.textContent = '받는 사람: ainsonicav@gmail.com\n제목: ' + subject + '\n\n' + body;
+      if (copyBtn) {
+        copyBtn.hidden = false;
+        copyBtn.onclick = function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(summary.textContent).then(function () {
+              copyBtn.textContent = '복사됨 ✓';
+              setTimeout(function () { copyBtn.textContent = '내용 복사'; }, 2000);
+            });
+          }
+        };
+      }
+      try { window.location.href = mailto; } catch (err) {}
+    });
+  }
+
   /* ---------- 단가 공개 스위치 반영 ---------- */
   function initPriceFlags() {
     loadData().then(function () { applyPriceFlags(); }).catch(function () {});
@@ -707,6 +762,7 @@
     initHomeSearch();
     initProductsList();
     initQuote();
+    initRfi();
     initPriceFlags();
     initScrollHints();
   });
