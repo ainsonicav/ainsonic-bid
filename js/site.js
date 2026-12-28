@@ -538,6 +538,11 @@
 
     function fillSelected(it) {
       current = it || null;
+      var fold = document.getElementById('selectedFold');
+      if (fold) {
+        fold.hidden = !it;
+        if (it) fold.open = true;
+      }
       setText('siBrand', it ? (it.placement === 'led' ? '삼아씨디에스 LED 안내전광판' : (it.brand === 'hk-audio' ? 'HK Audio' : it.brand === 'audiogrid' ? 'AudioGrid 전관방송' : '해은 (예산 맞춤 대안)')) : '');
       setText('siModel', it ? it.model : '');
       setText('siId', it ? it.id : '');
